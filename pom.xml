@@ -10,7 +10,7 @@
 		<maven.compiler.source>1.7</maven.compiler.source>
 		<maven.compiler.target>1.7</maven.compiler.target>
 		<!-- Spring version -->
-		<version.spring>4.2.1.RELEASE</version.spring>
+		<version.spring>6.2.18</version.spring>
 		<!-- Spring Third Party dependencies -->
 		<version.aopalliance>1.0</version.aopalliance>
 		<!-- Third Party dependencies -->
